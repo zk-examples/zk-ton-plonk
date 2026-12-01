@@ -4,11 +4,11 @@
 
 This repository demonstrates PLONK proof verification on TON. The same Circom circuits are exported to FunC and Tolk with `export-ton-verifier` and exercised through both getters and internal messages.
 
-For Groth16 examples, see [zk-ton-examples](https://github.com/zk-examples/zk-ton-example). For the TON verifier model, see the [TON zero-knowledge documentation](https://docs.ton.org/contract-dev/zero-knowledge).
+For Groth16 examples, see [zk-ton-examples](https://github.com/zk-examples/zk-ton-examples). For the TON verifier model, see the [TON zero-knowledge documentation](https://docs.ton.org/contract-dev/zero-knowledge).
 
 ## Reproducible circuit artifacts
 
-For normal development, install the exact dependencies and verify the checked-in artifacts without recompiling circuits or recreating proving keys:
+Use Node.js 24.22.1 and npm 11.13.0. For normal development, run these commands to install the locked dependencies and verify the checked-in circuit artifacts:
 
 ```sh
 npm ci
@@ -17,7 +17,7 @@ npm run circuits:verify
 
 `npm test` runs this fast manifest-backed verification automatically. It hashes every tracked source, R1CS, SYM, WASM, ZKey, verification key, Powers of Tau transcript, proof input, proof, and public-signal file. It also verifies every proof with snarkjs and confirms that a tampered proof is rejected. It does not invoke Circom, proving, or PLONK setup.
 
-To deliberately reproduce every artifact from source, run:
+To reproduce every artifact from source, run these commands on Windows with PowerShell:
 
 ```sh
 npm run circuits:build
