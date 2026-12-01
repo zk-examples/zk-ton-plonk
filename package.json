@@ -3,7 +3,7 @@
     "version": "0.0.1",
     "packageManager": "npm@11.13.0",
     "engines": {
-        "node": "24.16.0"
+        "node": "24.22.1"
     },
     "scripts": {
         "bp": "blueprint",
@@ -23,7 +23,7 @@
     },
     "dependencies": {
         "@ton/core": "~0",
-        "export-ton-verifier": "^3.0.3",
+        "export-ton-verifier": "latest",
         "snarkjs": "0.7.6"
     },
     "devDependencies": {

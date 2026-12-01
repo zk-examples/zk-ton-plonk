@@ -44,6 +44,7 @@ The five circuits cover conditional selection, Fibonacci evaluation, three-facto
 ## Generate contracts and wrappers
 
 ```sh
+npm update export-ton-verifier
 npm run export:verifiers
 npx export-ton-verifier import-wrapper wrappers/Verifier_func_plonk.ts --plonk --func --force
 npx export-ton-verifier import-wrapper wrappers/Verifier_tolk_plonk.ts --plonk --tolk --force
